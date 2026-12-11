@@ -1,5 +1,5 @@
 {
-  "project": "Aqeelah's Beauty Empire (ABE)",
+  "project": "Glossit",
   "cities": ["CPT", "JHB"],
   "lastUpdated": "2026-11-14",
   "stages": [
@@ -185,7 +185,7 @@
       "stageId": "stage_2",
       "title": "Brand Identity & Tech Portfolio Upload",
       "aqeelah": {
-        "title": "Set Up Official ABE Instagram & TikTok Pages",
+        "title": "Set Up Official Glossit Instagram & TikTok Pages",
         "description": "Choose our official handles, write a warm and clear 3-line bio explaining the Visual Contract concept, and plan our first 'Founding Techs' story highlight.",
         "deliverable": "Official IG & TikTok pages created with bio",
         "growthSkill": "Bringing Ideas Out of Your Head",
