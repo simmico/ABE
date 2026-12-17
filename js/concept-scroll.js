@@ -149,7 +149,7 @@
         if (p < 0.18) {
           stagePill.textContent = 'Stage 1 • The Polish Drop';
           stageCaption.textContent =
-            'The Visual Contract: turning every nail photo into a guaranteed booking.';
+            'Booked nail looks: turning every nail photo into a guaranteed booking.';
         } else if (p < 0.42) {
           stagePill.textContent = 'Stage 2 • Dusty-Rose Base Coat';
           stageCaption.textContent =
