@@ -79,9 +79,9 @@ const FALLBACK_ROADMAP = {
         "deliverable": "First 5 CPT nail techs logged in the sheet",
         "growthSkill": "Figuring Things Out Without Panicking",
         "growthWhy": "In the past, whenever you did not know where to start, your first instinct was to panic and call your dad or ask someone else what to do. I want you to see that when you break something down into small pieces, you do not need to panic at all. Searching for 5 nail techs at a time and writing down their prices teaches you how to gather facts on your own. Once the facts are written down in front of you, your mind stops spiralling because the answer is right there on the sheet.",
-        "completed": false,
-        "completedAt": null,
-        "notes": ""
+        "completed": true,
+        "completedAt": "2026-12-18T15:37:00+02:00",
+        "notes": "First 5 independent CPT nail techs logged in the Master Research Sheet."
       },
       "tech": {
         "title": "Build Core Schemas (UAC, Vouchers, Store, Ledger) & Security Rules",
@@ -223,9 +223,9 @@ const FALLBACK_ROADMAP = {
         "deliverable": "List of UI/UX tweaks from your beauty perspective",
         "growthSkill": "Speaking Up as an Equal Partner",
         "growthWhy": "I built the code, but you know how nail clients and salon owners actually think. Tell me straight what works and what needs changing, and trust that your opinion matters here.",
-        "completed": false,
-        "completedAt": null,
-        "notes": ""
+        "completed": true,
+        "completedAt": "2026-12-18T15:37:00+02:00",
+        "notes": "Reviewed the clickable Glossit feed and booking prototype with Rio and shared UI/UX feedback."
       },
       "tech": {
         "title": "Demo Stage 1 & 2 Prototype & Refine UI",
