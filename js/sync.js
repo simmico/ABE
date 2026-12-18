@@ -10,7 +10,7 @@ const STORAGE_KEY = 'abe_founder_progress_v1';
 const FALLBACK_ROADMAP = {
   "project": "Glossit",
   "cities": ["CPT", "JHB"],
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-12-18",
   "stages": [
     {
       "id": "stage_1",
@@ -55,9 +55,9 @@ const FALLBACK_ROADMAP = {
         "deliverable": "Google Sheet link + 5 to 7 Certified Pro quality rules",
         "growthSkill": "Trusting Your Judgement Instead of Overthinking",
         "growthWhy": "You already know a lot, but you let self-doubt and overthinking cloud your judgement. Think back to your shop when the techs you hired messed up and you literally had to go in and sort things out for clients yourself. Who better to write the checklist for what makes a nail tech genuinely good than someone who already lived through hiring the wrong people? You already know what quality you wished those techs had. Put those exact standards on paper and do not second-guess yourself.",
-        "completed": false,
-        "completedAt": null,
-        "notes": ""
+        "completed": true,
+        "completedAt": "2026-12-18T15:25:00+02:00",
+        "notes": "Live Master Research Google Sheet created and 6-standard Certified Pro Quality Checklist finalised (ops/GLOSSIT_CERTIFIED_PRO_CHECKLIST.md)."
       },
       "tech": {
         "title": "Initialise Flutter Project, Dynamic UAC Matrix & Feature Flags",
@@ -151,9 +151,9 @@ const FALLBACK_ROADMAP = {
         "deliverable": "5 CPT salons with quiet mid-week hours logged",
         "growthSkill": "Using What You Lived Through at Your Shop",
         "growthWhy": "You know firsthand what it felt like having quiet days at your shop when chairs sat empty. When you look at Google Maps and see other salons sitting empty on a Tuesday afternoon, remember how that felt for you. You are not guessing what salon owners want because you have literally been in their shoes.",
-        "completed": false,
-        "completedAt": null,
-        "notes": ""
+        "completed": true,
+        "completedAt": "2026-12-18T15:25:00+02:00",
+        "notes": "5 CPT independent salons logged with verified addresses and Tue to Thu operating hours in the Master Research Sheet."
       },
       "tech": {
         "title": "Build the Visual Contract Discovery Feed & Scout 3 JHB Salons",
@@ -175,9 +175,9 @@ const FALLBACK_ROADMAP = {
         "deliverable": "Final list of add-on toggles and extra minutes",
         "growthSkill": "Backing Your Own Decisions",
         "growthWhy": "Usually you wait for someone else to lead, or you ask your dad, your brother, or me before settling on something because you start overthinking. You know how when you ask me, I ask you questions back so you realise you already knew the right answer? That is what this is. Make the call on the add-ons, lock it in, and do not doubt yourself afterwards.",
-        "completed": false,
-        "completedAt": null,
-        "notes": ""
+        "completed": true,
+        "completedAt": "2026-12-18T15:25:00+02:00",
+        "notes": "Standard CPT/JHB add-on modifiers, extra minutes, and Golden Pricing Rule finalised and wired into abe_app."
       },
       "tech": {
         "title": "Build the Booking Screen & Dynamic Modifier Calculator",
@@ -247,9 +247,9 @@ const FALLBACK_ROADMAP = {
         "deliverable": "Personalised DM templates ready to copy-paste",
         "growthSkill": "Stopping Overthinking Before It Starts",
         "growthWhy": "When you have to message or speak to someone new, you normally freeze up because you do not know what to say. Having the script written out in your own words ahead of time means there is nothing left to overthink.",
-        "completed": false,
-        "completedAt": null,
-        "notes": ""
+        "completed": true,
+        "completedAt": "2026-12-18T15:25:00+02:00",
+        "notes": "All 4 Glossit outreach scripts finalised, aligned to Phase 1 rules and per-30-min chair pricing, and synced to founder-hub/data/scripts.json."
       },
       "tech": {
         "title": "Build the Tech Availability Calendar & Slot Engine",
